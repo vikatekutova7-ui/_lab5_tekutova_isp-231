@@ -1,0 +1,14 @@
+package lab8.items
+import lab8.world.Contract
+import lab7.items.Item
+
+fun main() {
+    val sword = Item(name = "Меч", price = 45000)
+    val potion = Item(name = "Зелье маны", price = 350)
+    sword.displayInfo()
+    potion.displayInfo()
+//    val con = Contract("Торговец Грам", "Сопровождение каравана", 1500, true)
+//    con.printContractInfo()
+//    val con1 = Contract("Безымянный", "Уничтожить крыс в подвале", 100,)
+//    con1.printContractInfo()
+}
